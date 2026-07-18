@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google-search-playwright"
+version = "4.0.1"
+description = "Unofficial Python bindings to the Google search engine using Playwright. Not affiliated with Google."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "BSD-3-Clause" }
+authors = [
+    { name = "SkillfulElectro", email = "electromutex@gmail.com" },
+]
+keywords = ["google", "search", "playwright", "web", "scraping"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Environment :: Console",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+dependencies = [
+    "playwright>=1.40",
+]
+
+[project.urls]
+Homepage = "https://github.com/SkillfulElectro/google-search-playwright"
+Source = "https://github.com/SkillfulElectro/google-search-playwright"
+Documentation = "https://python-googlesearch.readthedocs.io/en/latest/"
+Issues = "https://github.com/SkillfulElectro/google-search-playwright/issues"
+
+[project.scripts]
+google = "googlesearch.__main__:main"
+
+[tool.setuptools]
+packages = ["googlesearch"]
+
+[tool.setuptools.package-data]
+googlesearch = []
