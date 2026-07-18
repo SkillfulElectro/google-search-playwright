@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "google-search-playwright"
-version = "4.0.1"
+version = "4.0.2"
 description = "Unofficial Python bindings to the Google search engine using Playwright. Not affiliated with Google."
 readme = "README.md"
 requires-python = ">=3.8"
@@ -30,7 +30,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://github.com/SkillfulElectro/google-search-playwright"
 Source = "https://github.com/SkillfulElectro/google-search-playwright"
-Documentation = "https://python-googlesearch.readthedocs.io/en/latest/"
+Documentation = "https://google-search-playwright.readthedocs.io/en/latest/"
 Issues = "https://github.com/SkillfulElectro/google-search-playwright/issues"
 
 [project.scripts]
